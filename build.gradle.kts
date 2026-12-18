@@ -10,7 +10,7 @@ repositories {
     mavenCentral()
 }
 
-val ktorVersion = "3.5.0"
+val ktorVersion = "3.6.3"
 
 dependencies {
     implementation("io.ktor:ktor-client-core:$ktorVersion")
